@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pink Bloom | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html">Pink Bloom</a><nav class="nav" aria-label="Main navigation"><a class="active" href="index.html">Home</a><a href="perfumes.html">Perfumes</a><a href="accessories.html">Accessories</a><a href="about.html">About Us</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact Us</a><a href="faq.html">FAQ</a></nav><button class="nav-toggle" aria-label="Toggle navigation" onclick="toggleNav()">☰</button></div></header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-panel">
+          <h1>Elegant perfumes and accessories in a soft pink world.</h1>
+          <p class="hero-copy">A clean multi-page store concept built around a shared layout, a calm pink palette, and simple interactions for a class project or team showcase.</p>
+          <div class="hero-actions">
+            <a class="btn" href="perfumes.html">Shop Perfumes</a>
+            <a class="btn secondary" href="gallery.html">View Gallery</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <strong>Pink Bloom</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Latest Highlights</h2>
+        <div class="cards">
+          <article class="product-card">
+            <img alt="Floral perfume bottle" src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1200&q=80">
+            <h3>Rose Mist</h3>
+            <p>Fresh floral notes for everyday wear.</p>
+            <p class="price">$45</p>
+            <button class="btn" type="button" onclick="addToCart()">Add to Cart</button>
+          </article>
+          <article class="product-card">
+            <img alt="Luxury accessories" src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=1200&q=80">
+            <h3>Crystal Charm</h3>
+            <p>Minimal accessories with a soft shine.</p>
+            <p class="price">$22</p>
+            <button class="btn" type="button" onclick="addToCart()">Add to Cart</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 Team 7</p>
+      <div class="footer-links">
+        <a href="https://instagram.com">Instagram</a>
+        <a href="https://facebook.com">Facebook</a>
+        <a href="https://x.com">X</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
